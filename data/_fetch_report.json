@@ -1,0 +1,112 @@
+[
+  {
+    "key": "DXY",
+    "symbol": "DX-Y.NYB",
+    "ok": true,
+    "rows": 610,
+    "volume_rows": 504,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "UUP",
+    "symbol": "UUP",
+    "ok": true,
+    "rows": 502,
+    "volume_rows": 502,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "UST10Y",
+    "symbol": "^TNX",
+    "ok": true,
+    "rows": 502,
+    "volume_rows": 502,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "TLT",
+    "symbol": "TLT",
+    "ok": true,
+    "rows": 502,
+    "volume_rows": 502,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "SPX",
+    "symbol": "^GSPC",
+    "ok": true,
+    "rows": 502,
+    "volume_rows": 502,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "SPY",
+    "symbol": "SPY",
+    "ok": true,
+    "rows": 502,
+    "volume_rows": 502,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "BTC",
+    "symbol": "BTC-USD",
+    "ok": true,
+    "rows": 731,
+    "volume_rows": 731,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "GOLD",
+    "symbol": "GC=F",
+    "ok": true,
+    "rows": 506,
+    "volume_rows": 504,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "GLD",
+    "symbol": "GLD",
+    "ok": true,
+    "rows": 502,
+    "volume_rows": 502,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "OIL",
+    "symbol": "CL=F",
+    "ok": true,
+    "rows": 506,
+    "volume_rows": 504,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  },
+  {
+    "key": "USO",
+    "symbol": "USO",
+    "ok": true,
+    "rows": 502,
+    "volume_rows": 502,
+    "first": "2024-12-10",
+    "last": "2026-12-10",
+    "currency": "USD"
+  }
+]
